@@ -4,10 +4,10 @@ import CategorySection from "@/components/CategorySection";
 import ArticleCard from "@/components/ArticleCard";
 import Footer from "@/components/Footer";
 
-import lifestyleImg from '@assets/generated_images/Luxury_lifestyle_interior_c8ab0a72.png';
-import travelImg from '@assets/generated_images/Luxury_travel_destination_6e2dbcd3.png';
-import beautyImg from '@assets/generated_images/Luxury_beauty_products_eb62e267.png';
-import entertainmentImg from '@assets/generated_images/Luxury_entertainment_event_eba25d6e.png';
+import lifestyleImg from '@assets/generated_images/Diverse_luxury_lifestyle_interior_0b277523.png';
+import travelImg from '@assets/generated_images/Diverse_luxury_travel_c836f37e.png';
+import beautyImg from '@assets/generated_images/Diverse_beauty_products_edbf5cac.png';
+import entertainmentImg from '@assets/generated_images/Diverse_entertainment_event_817d5f40.png';
 
 export default function Home() {
   return (
