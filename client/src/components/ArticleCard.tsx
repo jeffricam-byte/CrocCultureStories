@@ -31,7 +31,9 @@ export default function ArticleCard({
         onClick={handleClick}
         data-testid={`card-article-featured`}
       >
-        {imageUrl && (
+        {imageUrl ? (
+          <img src={imageUrl} alt={title} className="absolute inset-0 w-full h-full object-cover" />
+        ) : (
           <div className="absolute inset-0 bg-muted" />
         )}
         <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent" />
@@ -71,8 +73,10 @@ export default function ArticleCard({
       onClick={handleClick}
       data-testid={`card-article-standard`}
     >
-      <div className="aspect-[3/4] bg-muted mb-4 overflow-hidden rounded-md">
-        {imageUrl && (
+      <div className="aspect-[3/4] bg-muted mb-4 overflow-hidden rounded-md relative">
+        {imageUrl ? (
+          <img src={imageUrl} alt={title} className="w-full h-full object-cover" />
+        ) : (
           <div className="w-full h-full bg-muted" />
         )}
       </div>

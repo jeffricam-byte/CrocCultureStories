@@ -1,8 +1,8 @@
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
-import { Instagram, Twitter } from "lucide-react";
-import { SiPinterest } from "react-icons/si";
+import { Instagram, Facebook } from "lucide-react";
+import { SiTiktok, SiX } from "react-icons/si";
 import { useState } from "react";
 
 export default function Footer() {
@@ -110,18 +110,26 @@ export default function Footer() {
             <Button 
               size="icon" 
               variant="ghost"
-              onClick={() => console.log('Pinterest clicked')}
-              data-testid="button-social-pinterest"
+              onClick={() => console.log('TikTok clicked')}
+              data-testid="button-social-tiktok"
             >
-              <SiPinterest className="w-5 h-5" />
+              <SiTiktok className="w-5 h-5" />
             </Button>
             <Button 
               size="icon" 
               variant="ghost"
-              onClick={() => console.log('Twitter clicked')}
-              data-testid="button-social-twitter"
+              onClick={() => console.log('Facebook clicked')}
+              data-testid="button-social-facebook"
             >
-              <Twitter className="w-5 h-5" />
+              <Facebook className="w-5 h-5" />
+            </Button>
+            <Button 
+              size="icon" 
+              variant="ghost"
+              onClick={() => console.log('X clicked')}
+              data-testid="button-social-x"
+            >
+              <SiX className="w-5 h-5" />
             </Button>
           </div>
 
